@@ -43,8 +43,8 @@ const Header = () => {
 
                 {/* Navigation */}
                 <nav className={`${styles.nav} ${isMenuOpen ? styles.navOpen : ''}`}>
+                    <Link href="/" className={styles.navLink} onClick={closeMenu}>Home</Link>
                     <Link href="/services" className={styles.navLink} onClick={closeMenu}>Services</Link>
-                    <Link href="/pricing" className={styles.navLink} onClick={closeMenu}>Pricing</Link>
                     <Link href="/faq" className={styles.navLink} onClick={closeMenu}>FAQ</Link>
                     <Link href="/about" className={styles.navLink} onClick={closeMenu}>About</Link>
                     <Link href="/contact" className={styles.navLink} onClick={closeMenu}>Contact</Link>

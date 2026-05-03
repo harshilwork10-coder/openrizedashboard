@@ -62,6 +62,7 @@ export default function ContactForm() {
                     <option value="Digital Marketing">Digital Marketing</option>
                     <option value="AI & Machine Learning">AI & Machine Learning</option>
                     <option value="Mobile App Development">Mobile App Development</option>
+                    <option value="Pricing / Quote">Pricing / Quote</option>
                     <option value="General Inquiry">General Inquiry</option>
                 </select>
             </div>

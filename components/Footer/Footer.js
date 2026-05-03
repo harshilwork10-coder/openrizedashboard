@@ -69,7 +69,7 @@ const Footer = () => {
                         <p style={{ marginBottom: '1rem' }}>Building the foundation for your digital future.</p>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1.5rem', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
                             <p>📍 Serving Elk Grove Village & Nearby Illinois Areas</p>
-                            <p>📞 <a href="tel:2243779043" style={{ color: 'inherit', textDecoration: 'none' }}>(224) 377-9043</a></p>
+                            <p>📞 <a href="tel:+12243779143" style={{ color: 'inherit', textDecoration: 'none' }}>+1 (224) 377 9143</a></p>
                             <p>✉️ <a href="mailto:openrize@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>openrize@gmail.com</a></p>
                         </div>
                         <div className={styles.social}>
@@ -100,7 +100,6 @@ const Footer = () => {
                         <h4>Company</h4>
                         <ul>
                             <li><Link href="/about">About Us</Link></li>
-                            <li><Link href="/pricing">Pricing</Link></li>
                             <li><Link href="/faq">FAQ</Link></li>
                             <li><Link href="/contact">Contact</Link></li>
                         </ul>

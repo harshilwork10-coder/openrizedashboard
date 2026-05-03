@@ -26,6 +26,13 @@ const projects = [
         image: "/portfolio-vaporluxe.png"
     },
     {
+        title: "Vibe Ad Studio",
+        description: "Generate high-converting ads from any URL—page-aware copy, multiple tones, and doc-style editing for fast creative testing and better hooks.",
+        url: "https://vibeadstudio.vercel.app/",
+        tags: ["AI", "Next.js", "Tailwind"],
+        image: "/portfolio-vibeadstudio.png"
+    },
+    {
         title: "Review Management System",
         description: "A comprehensive review management platform helping businesses aggregate, monitor, and respond to customer feedback.",
         url: "https://reviewmanagment.app/",

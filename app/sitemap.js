@@ -19,16 +19,10 @@ export default function sitemap() {
             priority: 0.8,
         },
         {
-            url: 'https://openrize.com/pricing',
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.5,
-        },
-        {
             url: 'https://openrize.com/contact',
             lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.5,
+            changeFrequency: 'monthly',
+            priority: 0.7,
         },
         {
             url: 'https://openrize.com/restaurant-pos-system',

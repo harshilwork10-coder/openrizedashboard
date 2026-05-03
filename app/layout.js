@@ -7,7 +7,7 @@ import LeadCapture from '../components/LeadCapture/LeadCapture';
 
 export const metadata = {
   metadataBase: new URL('https://openrize.com'),
-  title: 'Restaurant & Retail POS System | Custom POS Software & Website Development | Openrize',
+  title: 'OpenRize | Powerful Systems',
   description: 'Openrize provides powerful POS systems for restaurants, liquor stores, and retail businesses. Automate operations, increase productivity, and grow faster with Openrize POS.',
   manifest: '/manifest.json',
   keywords: ['POS system', 'restaurant POS', 'liquor store POS', 'retail POS', 'cloud POS software', 'custom website development', 'Openrize', 'point of sale system', 'local business website', 'POS system for restaurants', 'Google reviews automation'],
@@ -17,7 +17,7 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Restaurant & Retail POS System | Custom POS Software | Openrize',
+    title: 'OpenRize | Powerful Systems',
     description: 'Powerful POS systems for restaurants, liquor stores, and retail businesses. Automate operations and grow faster with Openrize.',
     url: 'https://openrize.com',
     siteName: 'Openrize',
@@ -33,7 +33,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Openrize | POS Systems for Restaurants & Retail',
+    title: 'OpenRize | Powerful Systems',
     description: 'Powerful POS systems for restaurants, liquor stores, and retail businesses.',
     images: ['/logo-v4.png'],
   },

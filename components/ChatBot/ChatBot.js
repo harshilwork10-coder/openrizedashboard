@@ -15,15 +15,15 @@ const faqs = [
     },
     {
         question: "What are your pricing models?",
-        answer: "We offer two pricing models: Fixed-Price (best for well-defined projects) and Hourly Rates (flexible for evolving projects). Which would you like to learn more about?",
+        answer: "We tailor pricing to each project—there is no public rate card. Email openrize@gmail.com or call +1 (224) 377 9143 for a custom quote. We often use fixed-price for defined scope or hourly for evolving work.",
         followUp: [
-            { label: "Fixed-Price", response: "Fixed-price works best for projects with clear requirements and strict budgets. You'll know the total cost upfront. Contact us for a detailed quote!" },
-            { label: "Hourly Rates", response: "Hourly rates provide flexibility for complex projects where requirements may evolve. Perfect for ongoing development. Let's discuss your needs!" }
+            { label: "Email for pricing", response: "Email openrize@gmail.com with your project details and we'll reply with next steps and pricing." },
+            { label: "Call us", response: "Reach us at +1 (224) 377 9143 to discuss scope and get a tailored estimate." }
         ]
     },
     {
         question: "How can I contact you?",
-        answer: "You can reach us at openrize@gmail.com or use our contact form. We also offer 24/7 live chat support!",
+        answer: "You can reach us at openrize@gmail.com, call +1 (224) 377 9143, or use our contact form. We also offer 24/7 live chat support!",
         followUp: [
             { label: "Send Email", response: "Email us at openrize@gmail.com and we'll respond within 24 hours." },
             { label: "Go to Contact Form", response: "Visit our Contact page to send us a message directly through the form." }
