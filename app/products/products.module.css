@@ -1,0 +1,280 @@
+.productSection {
+    padding: 6rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.lightProductSection {
+    padding: 6rem 0;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+@media (min-width: 992px) {
+    .grid {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .infoCol {
+        width: 55%;
+    }
+    
+    .visualCol {
+        width: 45%;
+    }
+}
+
+.badge {
+    align-self: flex-start;
+    background: rgba(139, 69, 19, 0.08);
+    color: var(--accent-blue);
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.tagline {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--accent-purple);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.infoCol p {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.infoCol h3 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    margin-top: 1.5rem;
+}
+
+.featureList {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.featureList li {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+.featureList li strong {
+    color: var(--text-primary);
+}
+
+.howList {
+    margin: 0 0 2rem 1.2rem;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.howList li {
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+.howList li strong {
+    color: var(--text-primary);
+}
+
+.pricing {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.lightProductSection .pricing {
+    background: var(--bg-secondary);
+}
+
+.pricing h4 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    margin-bottom: 0.8rem;
+}
+
+.pricingRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Mockup Layouts */
+.dashboardMockup, .posMockup, .studioMockup, .directoryMockup {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.lightProductSection .dashboardMockup, 
+.lightProductSection .posMockup, 
+.lightProductSection .studioMockup, 
+.lightProductSection .directoryMockup {
+    border-color: rgba(139, 69, 19, 0.15);
+}
+
+.mockupHeader {
+    background: var(--bg-secondary);
+    padding: 0.8rem 1.2rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot:nth-child(1) { background: #ff5f56; }
+.dot:nth-child(2) { background: #ffbd2e; }
+.dot:nth-child(3) { background: #27c93f; }
+
+.mockupTitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-left: 1rem;
+}
+
+.mockupContent {
+    padding: 2rem;
+}
+
+.statGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.statBox {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.statBox h5 {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 0.3rem;
+}
+
+.statBox p {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-purple);
+    margin: 0;
+}
+
+.recentActivity h5 {
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+}
+
+.recentActivity p {
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+/* POS specific */
+.posGrid {
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.posTable, .posTableActive {
+    border-radius: 12px;
+    padding: 2rem 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.posTable {
+    background: var(--bg-secondary);
+    border: 1px dashed var(--accent-purple);
+    color: var(--text-secondary);
+}
+
+.posTableActive {
+    background: rgba(139, 69, 19, 0.08);
+    border: 1.5px solid var(--accent-blue);
+    color: var(--accent-blue);
+}
+
+/* AI Studio specific */
+.aiResultBox {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.2rem;
+    margin-top: 1rem;
+}
+
+.aiResultBox h5 {
+    font-size: 0.8rem;
+    color: var(--accent-blue);
+    margin-bottom: 0.5rem;
+}
+
+.aiResultBox p {
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    margin-bottom: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Directory specific */
+.directoryList {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.directoryItem {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}

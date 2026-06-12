@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import styles from './ContactForm.module.css';
+import { trackEvent } from '../../lib/analytics';
 
 export default function ContactForm() {
     const [result, setResult] = useState("");
@@ -13,6 +14,7 @@ export default function ContactForm() {
         setResult("Sending....");
 
         const formData = new FormData(event.target);
+        const inquiryType = formData.get("inquiry_type");
 
         formData.append("access_key", "db435dff-63af-4161-95cd-deaa6f1a91e9");
 
@@ -27,6 +29,23 @@ export default function ContactForm() {
             if (data.success) {
                 setResult("Message Sent Successfully!");
                 setStatus("success");
+                
+                // Analytics Conversion tracking
+                trackEvent('form_submit', {
+                    inquiry_type: inquiryType,
+                    conversion_label: 'Contact Form Success'
+                });
+                trackEvent('form_submission', {
+                    inquiry_type: inquiryType,
+                    conversion_label: 'Contact Form Success'
+                });
+                if (inquiryType.includes('Demo') || inquiryType.includes('POS')) {
+                    trackEvent('demo_request', { product: inquiryType });
+                } else {
+                    trackEvent('consultation_booked', { service: inquiryType });
+                    trackEvent('consultation_booking', { service: inquiryType });
+                }
+
                 event.target.reset();
             } else {
                 console.log("Error", data);
@@ -58,12 +77,12 @@ export default function ContactForm() {
                 <label>Inquiry About</label>
                 <select name="inquiry_type" required defaultValue="">
                     <option value="" disabled>Select an option</option>
-                    <option value="Web Development">Web Development</option>
-                    <option value="Digital Marketing">Digital Marketing</option>
-                    <option value="AI & Machine Learning">AI & Machine Learning</option>
-                    <option value="Mobile App Development">Mobile App Development</option>
-                    <option value="Pricing / Quote">Pricing / Quote</option>
-                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Web Design Project">Web Design Project ($2,500-$15,000)</option>
+                    <option value="Workflow Automation Assessment">Workflow Automation Assessment</option>
+                    <option value="AI Marketing Studio Trial">AI Marketing Studio Trial ($29-$199/mo)</option>
+                    <option value="ReviewManagement SaaS Demo">ReviewManagement SaaS Demo ($49-$199/mo)</option>
+                    <option value="Foodies POS Solutions Demo">Foodies POS Solutions Demo ($3,000-$15,000)</option>
+                    <option value="Strategy Consulting & Maintenance">Strategy Consulting & Maintenance</option>
                 </select>
             </div>
             <div className={styles.inputGroup}>

@@ -6,40 +6,33 @@ import styles from './ChatBot.module.css';
 const faqs = [
     {
         question: "What services do you offer?",
-        answer: "We offer Web Development, Digital Marketing, AI/ML Solutions, Generative AI, Mobile Apps, DevOps, and Team Augmentation. Which service interests you?",
+        answer: "We focus on AI, Automation, and Growth Solutions: Custom Web Design, Workflow Automation, AI Marketing, Review Management, POS Solutions, and Strategy Consulting. Which area interests you?",
         followUp: [
-            { label: "Web Development", response: "Our web development includes enterprise solutions, custom e-commerce, bespoke development, and secure API/backend services. Contact us for a quote!" },
-            { label: "AI & Machine Learning", response: "We specialize in predictive analytics, computer vision, NLP solutions, and custom LLMs. Let's discuss your AI project!" },
-            { label: "Mobile Apps", response: "We build native iOS, Android, and cross-platform apps with React Native and Flutter. Ready to go mobile?" }
+            { label: "Web Design", response: "We build custom, high-converting websites optimized for search ranking and lead capture. Pricing runs from $2,500 to $15,000." },
+            { label: "Workflow Automation", response: "We connect your CRMs, billing, and booking calendars to eliminate manual data entry. Save hours every single week!" },
+            { label: "POS Solutions", response: "We deploy turnkey Foodies POS projects ($3,000-$15,000) for restaurants and cafes with floor maps and online ordering." }
         ]
     },
     {
-        question: "What are your pricing models?",
-        answer: "We tailor pricing to each project—there is no public rate card. Email openrize@gmail.com or call +1 (224) 377 9143 for a custom quote. We often use fixed-price for defined scope or hourly for evolving work.",
+        question: "What is your pricing structure?",
+        answer: "We offer both software-as-a-service subscriptions and custom project-based pricing. ReviewManagement is $49-$199/mo, AI Marketing Studio is $29-$199/mo, and Maintenance plans are $99-$499/mo.",
         followUp: [
-            { label: "Email for pricing", response: "Email openrize@gmail.com with your project details and we'll reply with next steps and pricing." },
-            { label: "Call us", response: "Reach us at +1 (224) 377 9143 to discuss scope and get a tailored estimate." }
+            { label: "Consultation Call", response: "Schedule a free strategy call! Email openrize@gmail.com or call +1 (224) 377 9143 to align on your project budget." }
+        ]
+    },
+    {
+        question: "Tell me about your SaaS products",
+        answer: "We build and host proprietary tools: ReviewManagement (boosts your Google map rating via auto-invites) and AI Marketing Studio (creates high-converting ad copy from URLs).",
+        followUp: [
+            { label: "ReviewManagement", response: "Increase organic leads! Try ReviewManagement starting at $49/mo. Reach out via email to start a 14-day free trial." }
         ]
     },
     {
         question: "How can I contact you?",
-        answer: "You can reach us at openrize@gmail.com, call +1 (224) 377 9143, or use our contact form. We also offer 24/7 live chat support!",
+        answer: "You can reach us at openrize@gmail.com, call +1 (224) 377 9143, or submit a request directly on our Contact page.",
         followUp: [
-            { label: "Send Email", response: "Email us at openrize@gmail.com and we'll respond within 24 hours." },
-            { label: "Go to Contact Form", response: "Visit our Contact page to send us a message directly through the form." }
+            { label: "Email support", response: "Write us at openrize@gmail.com and a systems consultant will respond within 24 hours." }
         ]
-    },
-    {
-        question: "What is your development process?",
-        answer: "Our process includes: Discovery → Design → Development → Testing → Deployment → Support. We follow agile methodologies for maximum flexibility.",
-        followUp: [
-            { label: "Tell me more", response: "We start with understanding your requirements, create wireframes and designs, develop iteratively with regular demos, thoroughly test, deploy to production, and provide ongoing support." }
-        ]
-    },
-    {
-        question: "Do you offer support after launch?",
-        answer: "Yes! We provide ongoing maintenance, bug fixes, feature updates, and 24/7 monitoring for all our projects. Peace of mind is included!",
-        followUp: []
     }
 ];
 

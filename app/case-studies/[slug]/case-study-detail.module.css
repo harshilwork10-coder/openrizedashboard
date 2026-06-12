@@ -1,0 +1,168 @@
+.detailGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+@media (min-width: 992px) {
+    .detailGrid {
+        flex-direction: row;
+    }
+    
+    .leftCol {
+        width: 30%;
+    }
+    
+    .rightCol {
+        width: 70%;
+        border-left: 1px solid var(--border-color);
+        padding-left: 3rem;
+    }
+}
+
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: var(--text-primary);
+    margin-bottom: 1.2rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.8rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    font-size: 0.8rem;
+    background: rgba(139, 69, 19, 0.08);
+    color: var(--accent-blue);
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.detailSection {
+    margin-bottom: 2.5rem;
+}
+
+.detailSection h2 {
+    font-size: 1.6rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.detailText {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.resultBlock {
+    background: linear-gradient(135deg, rgba(160, 82, 45, 0.03), rgba(139, 69, 19, 0.03));
+    border-left: 4px solid var(--accent-purple);
+    padding: 2rem;
+    border-radius: 0 12px 12px 0;
+}
+
+.resultText {
+    color: var(--accent-purple);
+    font-weight: 600;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.mockupContainer {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.mockupContainer h3 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.mockupGraphic {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.mockupHeader {
+    background: var(--bg-secondary);
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot:nth-child(1) { background: #ff5f56; }
+.dot:nth-child(2) { background: #ffbd2e; }
+.dot:nth-child(3) { background: #27c93f; }
+
+.mockupTitle {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    margin-left: 0.8rem;
+}
+
+.mockupBody {
+    padding: 1.5rem;
+}
+
+.miniResults {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.miniResults p {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.backLink {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.backLink:hover {
+    color: var(--text-primary);
+}

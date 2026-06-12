@@ -1,146 +1,121 @@
 .section {
     padding: 6rem 0;
     background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
 }
 
 .header {
     text-align: center;
-    margin-bottom: 4rem;
+    max-width: 800px;
+    margin: 0 auto 4rem;
 }
 
-.header h2 {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
+.eyebrow {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--accent-purple);
+    margin-bottom: 0.5rem;
 }
 
-.header p {
+.subtitle {
+    margin-top: 1rem;
     color: var(--text-secondary);
     font-size: 1.1rem;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
 }
 
 .card {
-    position: relative;
     background: var(--bg-primary);
-    border-radius: 20px;
-    overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    text-decoration: none;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2.5rem;
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
-    min-height: 400px;
-}
-
-.cardBg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
     height: 100%;
-    background-size: cover;
-    background-position: center;
-    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-}
-
-.overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 0.1) 0%,
-        rgba(0, 0, 0, 0.6) 50%,
-        rgba(0, 0, 0, 0.95) 100%
-    );
-    z-index: 1;
-    transition: opacity 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .card:hover {
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.03);
 }
 
-.card:hover .cardBg {
-    transform: scale(1.1);
-}
-
-.featuredCard {
-    border: 2px solid var(--accent-blue);
-    box-shadow: 0 4px 25px rgba(0, 180, 216, 0.2);
-}
-
-.content {
-    position: relative;
-    padding: 2rem;
-    z-index: 2;
-    color: white;
-}
-
-.content h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.75rem;
-    color: white;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.content p {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 0.95rem;
-    line-height: 1.6;
+.cardHeader {
     margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
 }
 
-.tags {
+.industryTag {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent-purple);
+    background: rgba(160, 82, 45, 0.08);
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.cardHeader h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.cardBody {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.itemDetail strong {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-secondary);
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.itemDetail p {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.resultText {
+    color: var(--accent-purple) !important;
+    font-weight: 600;
+}
+
+.techStack {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1.5rem;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
 }
 
 .tag {
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(4px);
-    color: white;
-    padding: 0.35rem 0.85rem;
-    border-radius: 20px;
     font-size: 0.75rem;
-    font-weight: 500;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
 }
 
-.link {
-    color: var(--accent-blue);
-    font-weight: 600;
-    font-size: 1.1rem;
-    transition: all 0.3s ease;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
-
-.card:hover .link {
-    gap: 0.75rem;
-    color: white;
-}
-
-@media (max-width: 768px) {
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .header h2 {
-        font-size: 2rem;
-    }
+.cardActions {
+    margin-top: auto;
 }

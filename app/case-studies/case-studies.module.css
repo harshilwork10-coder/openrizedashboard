@@ -1,0 +1,133 @@
+.studiesStack {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+.studyCard {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+@media (min-width: 992px) {
+    .studyCard {
+        flex-direction: row;
+    }
+    
+    .imageCol {
+        width: 35%;
+        min-height: 400px;
+    }
+    
+    .contentCol {
+        width: 65%;
+        padding: 3rem;
+    }
+}
+
+@media (max-width: 991px) {
+    .imageCol {
+        height: 250px;
+    }
+    
+    .contentCol {
+        padding: 2rem;
+    }
+}
+
+.imageCol {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+}
+
+.imageOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.6));
+    z-index: 1;
+}
+
+.tagsContainer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    font-size: 0.75rem;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(5px);
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 1.7rem;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.metricGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 576px) {
+    .metricGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.metricBox {
+    background: var(--bg-primary);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.metricBox h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.5px;
+}
+
+.metricBox p {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.resultBox {
+    border-left: 3px solid var(--accent-purple);
+    background: rgba(160, 82, 45, 0.03);
+}
+
+.resultBox p {
+    color: var(--accent-purple);
+}

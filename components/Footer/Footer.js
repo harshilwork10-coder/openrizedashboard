@@ -66,7 +66,7 @@ const Footer = () => {
                                 />
                             </div>
                         </Link>
-                        <p style={{ marginBottom: '1rem' }}>Building the foundation for your digital future.</p>
+                        <p style={{ marginBottom: '1rem' }}>AI, Automation, and Growth Solutions company helping SMBs grow and succeed.</p>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1.5rem', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
                             <p>📍 Serving Nationwide</p>
                             <p>📞 <a href="tel:+12243779143" style={{ color: 'inherit', textDecoration: 'none' }}>+1 (224) 377 9143</a></p>
@@ -90,18 +90,23 @@ const Footer = () => {
                     <div className={styles.links}>
                         <h4>Services</h4>
                         <ul>
-                            <li><Link href="/services#web-development">Web Development</Link></li>
-                            <li><Link href="/services#digital-marketing">Digital Marketing</Link></li>
-                            <li><Link href="/services#ai-ml">AI & Machine Learning</Link></li>
-                            <li><Link href="/services#generative-ai">Generative AI</Link></li>
+                            <li><Link href="/services#web-design">Web Design</Link></li>
+                            <li><Link href="/services#automation">Automation</Link></li>
+                            <li><Link href="/services#ai-marketing">AI Marketing</Link></li>
+                            <li><Link href="/services#review-management">Review Management</Link></li>
+                            <li><Link href="/services#pos-solutions">POS Solutions</Link></li>
+                            <li><Link href="/services#consulting">Consulting</Link></li>
                         </ul>
                     </div>
                     <div className={styles.links}>
                         <h4>Company</h4>
                         <ul>
                             <li><Link href="/about">About Us</Link></li>
-                            <li><Link href="/faq">FAQ</Link></li>
+                            <li><Link href="/industries">Industries</Link></li>
+                            <li><Link href="/products">Products</Link></li>
+                            <li><Link href="/case-studies">Case Studies</Link></li>
                             <li><Link href="/contact">Contact</Link></li>
+                            <li><Link href="/admin/gtm-dashboard" style={{ opacity: 0.75, fontSize: '0.85rem' }}>GTM Dashboard</Link></li>
                         </ul>
                     </div>
                 </div>

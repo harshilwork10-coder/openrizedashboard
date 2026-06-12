@@ -6,18 +6,28 @@ import styles from './HowItWorks.module.css';
 const steps = [
     {
         number: "01",
-        title: "Book a Free Audit",
-        desc: "We analyze your current website, systems, and online reputation to find hidden opportunities."
+        title: "Discover",
+        desc: "We analyze your current website, systems, and online reputation to find hidden operational bottlenecks."
     },
     {
         number: "02",
-        title: "Get a Custom Plan",
-        desc: "We provide tailored solutions for growth, mapping out exactly what you need to attract more customers."
+        title: "Plan",
+        desc: "We build a detailed implementation blueprint customized for your business, detailing workflows and timelines."
     },
     {
         number: "03",
-        title: "See Results",
-        desc: "Sit back as our systems bring in more leads, reviews, and revenue effortlessly."
+        title: "Build",
+        desc: "Our engineers configure modern digital solutions, integrate APIs, and code custom Next.js storefronts."
+    },
+    {
+        number: "04",
+        title: "Launch",
+        desc: "We thoroughly test system operations across viewports and launch your new automated workflows."
+    },
+    {
+        number: "05",
+        title: "Support",
+        desc: "We offer continuous 24/7 security scans, daily backups, and prompt developer support."
     }
 ];
 
@@ -32,7 +42,7 @@ export default function HowItWorks() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                     >
-                        How It Works
+                        Our Process Timeline
                     </motion.h2>
                     <motion.p
                         className={styles.subtitle}
@@ -41,7 +51,7 @@ export default function HowItWorks() {
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
                     >
-                        Three simple steps to level up your business operations.
+                        How we differentiate Openrize from generic agencies and protect your systems.
                     </motion.p>
                 </div>
 
@@ -53,7 +63,7 @@ export default function HowItWorks() {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.2 + idx * 0.15 }}
+                            transition={{ delay: 0.1 + idx * 0.1 }}
                         >
                             <div className={styles.cardNumber}>{step.number}</div>
                             <h3 className={styles.cardTitle}>{step.title}</h3>
@@ -69,8 +79,8 @@ export default function HowItWorks() {
                     viewport={{ once: true }}
                     transition={{ delay: 0.6 }}
                 >
-                    <Link href="#audit" className={`btn ${styles.ctaButton}`}>
-                        Get Your Free Audit Today
+                    <Link href="/contact" className={`btn ${styles.ctaButton}`}>
+                        Partner With Us Today
                     </Link>
                 </motion.div>
             </div>

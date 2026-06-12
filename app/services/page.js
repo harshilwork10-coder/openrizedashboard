@@ -30,7 +30,7 @@ export default function ServicesPage() {
                                 style={{
                                     fontSize: '1.5rem',
                                     marginBottom: '1rem',
-                                    ...(category.id === 'digital-marketing' || category.id === 'generative-ai' || category.id === 'devops' ? { borderColor: 'var(--accent-purple)' } : {})
+                                    ...(category.id === 'automation' || category.id === 'review-management' || category.id === 'consulting' ? { borderColor: 'var(--accent-purple)' } : {})
                                 }}
                             >
                                 {category.category}

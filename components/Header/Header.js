@@ -45,7 +45,9 @@ const Header = () => {
                 <nav className={`${styles.nav} ${isMenuOpen ? styles.navOpen : ''}`}>
                     <Link href="/" className={styles.navLink} onClick={closeMenu}>Home</Link>
                     <Link href="/services" className={styles.navLink} onClick={closeMenu}>Services</Link>
-                    <Link href="/faq" className={styles.navLink} onClick={closeMenu}>FAQ</Link>
+                    <Link href="/industries" className={styles.navLink} onClick={closeMenu}>Industries</Link>
+                    <Link href="/products" className={styles.navLink} onClick={closeMenu}>Products</Link>
+                    <Link href="/case-studies" className={styles.navLink} onClick={closeMenu}>Case Studies</Link>
                     <Link href="/about" className={styles.navLink} onClick={closeMenu}>About</Link>
                     <Link href="/contact" className={styles.navLink} onClick={closeMenu}>Contact</Link>
                 </nav>
